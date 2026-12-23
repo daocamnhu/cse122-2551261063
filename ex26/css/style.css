@@ -1,0 +1,250 @@
+:root {
+    color-scheme: light;
+    --primary-color: #00b765;
+    --success-color: #00b765;
+    --success-dark: #000f50;
+    --success-light: #d1fae5;
+    --success-border: #a7f3d0;
+    --success-text: #065f46;
+
+    --secondary-color: #e5e7eb;
+    --secondary-hover: #d1d5db;
+
+    --text-color: #1f2937;
+    --text-secondary: #374151;
+    --muted-color: #9ca3af;
+
+    --border-color: #d1d5db;
+    --card-border-color: #e5e7eb;
+    --background-color: #f3f4f6;
+    --white: #ffffff;
+
+    --focus-color: #60a5fa;
+    --focus-shadow: rgba(59, 130, 246, 0.18);
+    --radio-color: #1677ff;
+
+    --card-radius: 12px;
+    --input-radius: 8px;
+    --button-radius: 8px;
+    --transition-speed: 0.2s;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--background-color);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.club-card {
+    width: 100%;
+    max-width: 720px;
+    margin-top: 24px;
+    border: 1px solid var(--card-border-color);
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+.club-card .card-header {
+    padding: 14px 20px;
+    background-color: var(--success-color);
+    color: var(--white);
+    font-size: 16px;
+}
+
+.club-card .card-body {
+    padding: 24px 26px;
+    color: var(--text-color);
+}
+
+.form-field {
+    min-width: 0;
+}
+
+.form-label,
+.form-field > label,
+.form-group > label,
+fieldset legend {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--input-radius);
+    background-color: var(--white);
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition:
+        border-color var(--transition-speed),
+        box-shadow var(--transition-speed);
+}
+
+.form-control::placeholder {
+    color: var(--muted-color);
+}
+
+.form-control:focus {
+    border-color: var(--focus-color);
+    box-shadow: 0 0 0 3px var(--focus-shadow);
+}
+
+textarea.form-control {
+    min-height: 86px;
+    resize: vertical;
+}
+
+.radio,
+.check {
+    accent-color: var(--radio-color);
+    cursor: pointer;
+}
+
+.form-group .form-field {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-field:has(input[type="radio"]) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-group .form-field label,
+.form-field:has(input[type="radio"]) label,
+.check + label,
+.form-check-label {
+    margin-bottom: 0;
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.btn-solid {
+    display: inline-block;
+    padding: 9px 16px;
+    border: none;
+    border-radius: var(--button-radius);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color var(--transition-speed),
+        transform var(--transition-speed),
+        box-shadow var(--transition-speed);
+}
+
+.theme-secondary {
+    background-color: var(--secondary-color);
+    color: var(--text-secondary);
+}
+
+.theme-secondary:hover {
+    background-color: var(--secondary-hover);
+}
+
+.theme-success {
+    background-color: var(--success-color);
+    color: var(--white);
+}
+
+button.theme-success:hover {
+    background-color: var(--success-dark);
+}
+
+.btn-solid:active {
+    transform: translateY(1px);
+}
+
+.btn-solid:focus-visible,
+.radio:focus-visible,
+.check:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
+.alert.theme-success {
+    padding: 14px 16px;
+    border: 1px solid var(--success-border);
+    border-radius: var(--input-radius);
+    background-color: var(--success-light);
+    color: var(--success-text);
+    line-height: 1.6;
+}
+@media (max-width: 767px) {
+    body {
+        padding: 16px 0;
+    }
+
+    .club-card {
+        margin-top: 8px;
+    }
+
+    .club-card .card-body {
+        padding: 18px;
+    }
+    .form-group .d-flex {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .btn-solid {
+        margin-top: 5px;
+    }
+}
+@media (max-width: 400px) {
+    .club-card .card-header {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .club-card .card-body {
+        padding: 16px;
+    }
+
+    .btn-solid {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--background-color);
+        color: var(--text-color);
+    }
+
+    .club-card,
+    .club-card .card-body {
+        background-color: var(--white);
+        color: var(--text-color);
+    }
+
+    .form-control {
+        background-color: var(--white);
+        color: var(--text-color);
+    }
+}
