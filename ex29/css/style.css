@@ -1,0 +1,160 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+}
+
+html,
+body {
+    background-color: #f1f3f5 !important;
+    color: #212529 !important;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+.bg-1 {
+    background-color: #f1f3f5 !important;
+}
+
+
+.container {
+    max-width: 900px;
+}
+
+.card {
+    background-color: #ffffff !important;
+    color: #212529 !important;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.card-body {
+    background-color: #ffffff !important;
+    padding: 1.5rem;
+}
+
+
+h4 {
+    color: #212529 !important;
+    font-weight: bold;
+}
+
+.badge-lg {
+    font-size: 13px;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.theme-primary {
+    background-color: #0d8cf0 !important;
+    color: #ffffff !important;
+}
+
+.theme-success {
+    background-color: #20b56b !important;
+    color: #ffffff !important;
+}
+
+.theme-warning {
+    background-color: #ffcc00 !important;
+    color: #212529 !important;
+}
+
+
+.table-responsive {
+    background-color: #ffffff !important;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    min-width: 650px;
+    margin-bottom: 0;
+
+    --bs-table-bg: #ffffff;
+    --bs-table-color: #212529;
+    --bs-table-striped-bg: #f1f1f1;
+    --bs-table-striped-color: #212529;
+    --bs-table-hover-bg: #e5e5e5;
+    --bs-table-hover-color: #212529;
+}
+
+.table thead th {
+    background-color: #080808 !important;
+    color: #ffffff !important;
+    padding: 8px;
+    white-space: nowrap;
+    border-color: #333333;
+}
+
+.table tbody td {
+    background-color: #ffffff;
+    color: #212529 !important;
+    padding: 8px;
+    vertical-align: middle;
+    border-color: #dddddd;
+}
+
+
+.table tbody tr:nth-child(even) td {
+    background-color: #f1f1f1 !important;
+}
+
+
+.table tbody tr:hover td {
+    background-color: #e5e5e5 !important;
+}
+
+
+.pagination {
+    gap: 4px;
+}
+
+.page-link {
+    background-color: #ffffff !important;
+    color: #1685d5 !important;
+    border: 1px solid #dee2e6 !important;
+    border-radius: 4px;
+    padding: 8px 12px;
+}
+
+.page-item.active .page-link {
+    background-color: #1685e5 !important;
+    color: #ffffff !important;
+    border-color: #1685e5 !important;
+}
+
+.page-item.disabled .page-link {
+    background-color: #f1f1f1 !important;
+    color: #999999 !important;
+}
+
+
+@media (max-width: 576px) {
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+
+    h4 {
+        font-size: 19px;
+    }
+
+    .badge-lg {
+        font-size: 12px;
+    }
+
+    .page-link {
+        padding: 7px 10px;
+    }
+}
