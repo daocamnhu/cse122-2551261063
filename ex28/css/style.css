@@ -1,0 +1,126 @@
+
+
+body {
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+}
+
+h1 {
+    letter-spacing: 0.5px;
+}
+
+
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+
+
+.slide-caption {
+    width: max-content;
+    max-width: 85%;
+    padding: 12px 28px;
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.slide-caption h5 {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Khu vực nút điều khiển */
+.carousel-overlay-controls {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    pointer-events: none;
+}
+
+.carousel-overlay-controls button,
+.carousel-overlay-controls .carousel-indicators {
+    pointer-events: auto;
+}
+
+.carousel-overlay-controls .carousel-indicators {
+    position: static;
+    margin: 0;
+    display: flex;
+    gap: 8px;
+}
+
+
+.carousel-overlay-controls > button {
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+.destination-info .nav {
+    gap: 8px;
+}
+
+.destination-info .nav-link {
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.destination-info .tab-content {
+    min-height: 125px;
+}
+
+.destination-info .tab-pane h5 {
+    color: var(--bs-primary);
+    margin-bottom: 12px;
+}
+
+
+@media (max-width: 576px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .carousel-item img {
+        height: 260px;
+    }
+
+    .slide-caption {
+        max-width: 75%;
+        padding: 8px 14px;
+        margin-bottom: 65px !important;
+    }
+
+    .slide-caption h5 {
+        font-size: 16px;
+    }
+
+    .slide-caption p {
+        font-size: 13px;
+    }
+
+    .carousel-overlay-controls {
+        padding: 0 8px;
+    }
+
+    .destination-info .nav {
+        gap: 4px;
+    }
+
+    .destination-info .nav-link {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .destination-info .tab-content {
+        padding: 20px !important;
+    }
+}
